@@ -1,1 +1,1 @@
-![](http://snack.to/bxp5g33nr)Welcome to the adb-wireless wiki!
+[Imgur](https://i.imgur.com/n4hph1M.png)Welcome to the adb-wireless wiki!
