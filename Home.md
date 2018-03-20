@@ -4,4 +4,4 @@ Welcome to the adb-wireless wiki!
 
 Email me at growtopiajaw@gmail.com if you have any questions.
 
-Do visit my website too at growtopiajaw.rf.gd to follow what I am doing recently!
+Do visit my website too at [growtopiajaw.rf.gd](growtopiajaw.rf.gd) to follow what I am doing recently!
