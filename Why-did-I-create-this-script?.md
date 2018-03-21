@@ -1,6 +1,6 @@
 I first created this script for my own use.
 
-I created this script because Vysor (by Koush Dutta) I will use my device wirelessly connected via my Mobile Hotspot almost all the time (My home doesn't have Wi-Fi.
+I created this script because Vysor (by Koush Dutta) I will use my device wirelessly connected via my Mobile Hotspot almost all the time (My home doesn't have Wi-Fi).
 
 So, I will need to use Data Connection if I need an Internet Connection and the signal strength of my Mobile Network Provider Hotlink 'A Malaysian Mobile Network Provider' isn't that great.
 
